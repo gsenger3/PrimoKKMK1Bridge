@@ -719,7 +719,10 @@ final class ReaperSession {
         onReceive?(address, args)
         if !connected {
             connected = true
-            handshake()  // REAPER may have started after us; skipped if we just sent it
+            // REAPER may have started after us, so the last handshake can have gone out before it was listening: send
+            // it now, however recent that was (issue #48). A replay, which isn't watched, stays as recorded.
+            if watchTimer != nil { lastHandshake = .distantPast }
+            handshake()
             onEvent?(.connected)
         }
         let p = address.split(separator: "/").map(String.init)
