@@ -13,7 +13,7 @@ The system consists of two programs:
 login, every mode and view, every default assignment, and the config file. The editor's Help menu opens it. Its
 source is [doc/GUIDE.md](doc/GUIDE.md).
 
-Tested on an S61 MK1 (firmware 72) with macOS 26 and REAPER 7.61.
+Tested on an S61 MK1 (firmware 72) with macOS 26 and REAPER 7.86.
 
 ## How It Works
 

@@ -14,7 +14,7 @@ The system consists of two programs:
 - Native Instruments Komplete Kontrol S-series MK1 keyboard (S25/S49/S61/S88). Tested on an S61 MK1, firmware 72. The S25, S49 and S88 should work
   but haven't been tested.
 - Apple macOS 14 or later, Apple Silicon or Intel.
-- [Optional] Cockos REAPER to utilize REAPER mode. _Tested on REAPER 7.61_.
+- [Optional] Cockos REAPER to utilize REAPER mode. _Tested on REAPER 7.86_.
 
 ## Install
 
