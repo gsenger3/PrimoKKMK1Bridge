@@ -207,7 +207,7 @@
 <li>Native Instruments Komplete Kontrol S-series MK1 keyboard (S25/S49/S61/S88). Tested on an S61 MK1, firmware 72. The S25, S49 and S88 should work
   but haven't been tested.</li>
 <li>Apple macOS 14 or later, Apple Silicon or Intel.</li>
-<li>[Optional] Cockos REAPER to utilize REAPER mode. <em>Tested on REAPER 7.61</em>.</li>
+<li>[Optional] Cockos REAPER to utilize REAPER mode. <em>Tested on REAPER 7.86</em>.</li>
 </ul>
 <h2 id="install">Install<a class="headerlink" href="#install" title="Permanent link">&para;</a></h2>
 <ol>
@@ -527,7 +527,7 @@ track, and REAPER scrolls to it.</p>
 </tr>
 </tbody>
 </table>
-<p><strong>Page ▶</strong> shows the next 8 sends (page 2: sends 4–11, page 3: sends 12–16), and <strong>Page ◀</strong> goes back. Only sends that are routed somewhere appear, in order, each with the track it feeds and its level.</p>
+<p><strong>Page ▶</strong> shows the next 8 sends (page 2: sends 4–11, page 3: sends 12–16), and <strong>Page ◀</strong> goes back. Only sends that are routed somewhere appear, in order, each with the track it feeds and its level. A send's level has a <em>▷</em> in front (<em>▷-6.24DB</em>), so it doesn't read as the track's own volume.</p>
 <p>The left display shows the track's name and <em>TRK n</em>, or the page, such as <em>PAGE 2/2</em>. The record-arm display also shows the monitoring (<em>ON MON</em>, <em>off AUTO</em>); while Shift is held it shows <em>MONITOR</em>.</p>
 <h3 id="komplete-kontrol-view_1">Komplete Kontrol View<a class="headerlink" href="#komplete-kontrol-view_1" title="Permanent link">&para;</a></h3>
 <p>The knobs and eight navigation buttons send fixed CCs for Komplete Kontrol's NKS MIDI template, similar to Novation's Launchkey keyboards. CCs are transmitted on <code>Primo Komplete Kontrol MK1</code>, Channel 1. The other buttons passthru their REAPER assignments. Turning the Navigate knob picks the previous or next track and keeps you in this view; the track you pick also becomes REAPER's only selected track, and REAPER scrolls to it.</p>
@@ -655,7 +655,7 @@ track, and REAPER scrolls to it.</p>
 <h3 id="reaper-lightguide">REAPER Lightguide<a class="headerlink" href="#reaper-lightguide" title="Permanent link">&para;</a></h3>
 <p>In REAPER mode, the keyboard's light guide (the lights above the keys) shows the <strong>selected track's color on every key</strong>. Its settings are in the <strong>REAPER Lightguide</strong> section of the editor's Settings page.</p>
 <ul>
-<li><strong>Brightness:</strong> 50% by default. The color is corrected so a white track looks white rather than purple.</li>
+<li><strong>Brightness:</strong> 50% by default. The color is corrected so a white track looks white rather than purple, and so colors look as they do on screen: yellow and orange don't lean green, and muted colors such as brown show as a deeper, dimmer shade rather than gray.</li>
 <li><strong>No color:</strong> a track without a color of its own leaves the keys dark, and so does having no track selected.</li>
 <li><strong>Turning it off:</strong> turn off <strong>Enable Lightguide</strong>.</li>
 </ul>
@@ -1393,5 +1393,5 @@ with plain MIDI learn everywhere.</p>
 
 <!--
 MkDocs version : 1.6.1
-Build Date UTC : 2026-11-15 04:14:28.353880+00:00
+Build Date UTC : 2026-11-29 03:03:45.853568+00:00
 -->
